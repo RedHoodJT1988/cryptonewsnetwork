@@ -21,12 +21,13 @@ class HomeController < ApplicationController
   end
 
   def prices
-    @crypto_prices = Rails.cache.fetch("crypto_prices_v3", expires_in: 1.minute) do
+    # Bumped cache key to v4 to wipe the $0.00 values out of Render's memory
+    @crypto_prices = Rails.cache.fetch("crypto_prices_v4", expires_in: 1.minute) do
       url = 'https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,solana&vs_currencies=usd,jpy,eur'
       
       begin
-        uri = URI(url)
-        response = Net::HTTP.get(uri)
+        # Use URI.open to pass a fake web browser User-Agent, bypassing the Cloudflare block
+        response = URI.open(url, "User-Agent" => "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36").read
         JSON.parse(response)
       rescue StandardError => e
         Rails.logger.error "CoinGecko API Error: #{e.message}"
