@@ -1,0 +1,45 @@
+<div class="container py-4">
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+      <h1 class="h2 mb-1">Article Search Results</h1>
+      <p class="text-muted mb-0">Search results from CoinTelegraph</p>
+    </div>
+    <%= link_to "← Back to News", root_path, class: "btn btn-outline-secondary" %>
+  </div>
+
+  <% if @query.present? %>
+    <p class="text-muted">Showing articles matching: <strong><%= @query %></strong></p>
+  <% end %>
+
+  <% if @results.any? %>
+    <div class="list-group mt-3 shadow-sm">
+      <% @results.each do |article| %>
+        <a href="<%= article.link %>" target="_blank" rel="noopener" class="list-group-item list-group-item-action py-3">
+          <div class="d-flex w-100 justify-content-between align-items-center">
+            <h5 class="mb-1 text-primary"><%= article.title %></h5>
+            
+            <%# Safely format the date if the RSS feed provided one %>
+            <small class="text-muted text-nowrap ms-3">
+              <%= article.pubDate.strftime("%b %d, %Y") if article.pubDate %>
+            </small>
+          </div>
+          
+          <%# Optional: Show a brief snippet of the article description if available %>
+          <% if article.description.present? %>
+            <p class="mb-1 mt-2 text-dark small text-truncate" style="max-width: 100%;">
+              <%= strip_tags(article.description).truncate(150) %>
+            </p>
+          <% end %>
+        </a>
+      <% end %>
+    </div>
+  <% elsif @query.present? %>
+    <div class="alert alert-info mt-3 d-flex align-items-center">
+      <span class="fs-4 me-3">🔍</span>
+      <div>
+        <strong>No articles found.</strong><br>
+        We couldn't find any recent news matching "<%= @query %>". Try a different keyword.
+      </div>
+    </div>
+  <% end %>
+</div>

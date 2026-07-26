@@ -1,0 +1,16 @@
+<div class="news-container">
+  <h2>Latest Crypto News</h2>
+
+  <% if @news.any? %>
+	 <div class="list-group">
+	  <% @news.each do |article| %>
+	  	<a href="<%= article.link %>" target="_blank" class="list-group-item list-group-item-action">
+	  		<h5 class="mb-1"><%= article.title %></h5>
+	  	  <small class="text-muted"><%= article.pubDate.strftime("%B %d, %Y") %></small>
+	  	</a>
+	  	<% end %>
+	  </div>
+	 <% else %>
+	  <p>Unable to load news at this time.</p>
+	<% end %>
+</div>

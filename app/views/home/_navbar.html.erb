@@ -1,0 +1,26 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <%= link_to "CryptoNews", root_path, class: "navbar-brand" %>
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <%= link_to "Home", root_path, class: "nav-link active", "aria-current": "page" %>
+        </li>
+        <li class="nav-item">
+          <%= link_to "Live Prices", prices_path, class: "nav-link" %>
+        </li>
+      </ul>
+      
+      <!-- The Rails Search Form -->
+      <%= form_with url: search_path, method: :get, class: "d-flex", role: "search" do |form| %>
+        <%= form.text_field :query, value: params[:query], class: "form-control me-2", type: "search", placeholder: "Search coins...", "aria-label": "Search" %>
+        <%= form.submit "Search", class: "btn btn-outline-success" %>
+      <% end %>
+    </div>
+  </div>
+</nav>

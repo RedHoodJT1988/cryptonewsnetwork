@@ -1,0 +1,843 @@
+Started GET "/" for 127.0.0.1 at 2026-07-25 18:31:48 -0500
+  [1m[35m (3.6ms)[0m  [1m[35mCREATE TABLE "schema_migrations" ("version" varchar NOT NULL PRIMARY KEY)[0m
+  [1m[35m (0.2ms)[0m  [1m[35mCREATE TABLE "ar_internal_metadata" ("key" varchar NOT NULL PRIMARY KEY, "value" varchar, "created_at" datetime(6) NOT NULL, "updated_at" datetime(6) NOT NULL)[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.2ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+Processing by Rails::WelcomeController#index as HTML
+  Rendering .nix-gems/gems/railties-7.2.3/lib/rails/templates/rails/welcome/index.html.erb
+  Rendered .nix-gems/gems/railties-7.2.3/lib/rails/templates/rails/welcome/index.html.erb (Duration: 1.9ms | GC: 0.0ms)
+Completed 200 OK in 48ms (Views: 10.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/home/index" for 127.0.0.1 at 2026-07-25 19:01:39 -0500
+  [1m[36mActiveRecord::SchemaMigration Load (0.9ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.6ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 844.8ms | GC: 133.0ms)
+Completed 200 OK in 888ms (Views: 854.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 134.9ms)
+
+
+Started GET "/home/index" for 127.0.0.1 at 2026-07-25 19:02:12 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.3ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 41.6ms | GC: 0.0ms)
+Completed 200 OK in 51ms (Views: 43.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/home/prices" for 127.0.0.1 at 2026-07-25 19:04:23 -0500
+  [1m[36mActiveRecord::SchemaMigration Load (1.0ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+Processing by HomeController#prices as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/prices.html.erb within layouts/application
+  Rendered home/prices.html.erb within layouts/application (Duration: 0.6ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 264.4ms | GC: 0.1ms)
+Completed 200 OK in 298ms (Views: 275.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.7ms)
+
+
+Started GET "/favicon.ico" for 127.0.0.1 at 2026-07-25 19:04:28 -0500
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+Started GET "/" for 127.0.0.1 at 2026-07-25 19:06:08 -0500
+  
+ArgumentError (Missing :controller key on routes definition, please check your routes.):
+  
+config/routes.rb:2:in 'block in <compiled>'
+config/routes.rb:1:in '<compiled>'
+Started GET "/favicon.ico" for 127.0.0.1 at 2026-07-25 19:06:09 -0500
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+Started GET "/" for 127.0.0.1 at 2026-07-25 19:06:20 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.9ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 32.1ms | GC: 4.1ms)
+Completed 200 OK in 43ms (Views: 35.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 4.1ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 19:21:37 -0500
+  [1m[36mActiveRecord::SchemaMigration Load (1.0ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.6ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1242.7ms | GC: 86.3ms)
+Completed 200 OK in 1276ms (Views: 1253.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 87.7ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 19:30:22 -0500
+  [1m[36mActiveRecord::SchemaMigration Load (0.9ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.6ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 1342.9ms | GC: 279.7ms)
+Completed 200 OK in 1390ms (Views: 1354.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 279.7ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 19:33:29 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.3ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.6ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 59.1ms | GC: 23.9ms)
+Completed 200 OK in 70ms (Views: 63.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 23.9ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 19:35:29 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.6ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 9.6ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 32.6ms | GC: 1.8ms)
+Completed 200 OK in 40ms (Views: 34.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.8ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 19:35:42 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 2.6ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 1.8ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 42.9ms | GC: 14.7ms)
+Completed 200 OK in 57ms (Views: 48.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 14.7ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 19:38:14 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 1.0ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.3ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 29.2ms | GC: 2.0ms)
+Completed 200 OK in 35ms (Views: 32.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 2.0ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 19:39:06 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 1.1ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.4ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 27.8ms | GC: 7.5ms)
+Completed 200 OK in 34ms (Views: 30.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 7.5ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 19:39:33 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.5ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.4ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 25.1ms | GC: 1.7ms)
+Completed 200 OK in 34ms (Views: 27.9ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 2.1ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 19:40:28 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.5ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.4ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 27.7ms | GC: 7.0ms)
+Completed 200 OK in 34ms (Views: 29.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 7.0ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 19:43:09 -0500
+  [1m[36mActiveRecord::SchemaMigration Load (1.7ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 1.1ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.5ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 363.3ms | GC: 43.1ms)
+Completed 200 OK in 417ms (Views: 378.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 43.1ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 19:49:48 -0500
+  [1m[36mActiveRecord::SchemaMigration Load (0.9ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.6ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.6ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 355.0ms | GC: 41.2ms)
+Completed 200 OK in 384ms (Views: 363.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 41.2ms)
+
+
+Started GET "/_/a0ba12d2.js" for 127.0.0.1 at 2026-07-25 19:49:49 -0500
+  
+ActionController::RoutingError (No route matches [GET] "/_/a0ba12d2.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/modifiers/index.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/enums.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/utils/detectOverflow.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/popper-lite.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/modifiers/applyStyles.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/modifiers/arrow.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/modifiers/computeStyles.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/modifiers/eventListeners.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/modifiers/flip.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/modifiers/hide.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/modifiers/offset.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/modifiers/popperOffsets.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/modifiers/preventOverflow.js"):
+  
+Started GET "/_/7a91f8b9.js" for 127.0.0.1 at 2026-07-25 19:49:51 -0500
+  
+ActionController::RoutingError (No route matches [GET] "/assets/dom-utils/getCompositeRect.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/_/7a91f8b9.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/dom-utils/instanceOf.js"):
+  
+Started GET "/_/7742d4ca.js" for 127.0.0.1 at 2026-07-25 19:49:52 -0500
+Started GET "/_/b8df2d1e.js" for 127.0.0.1 at 2026-07-25 19:49:52 -0500
+  
+ActionController::RoutingError (No route matches [GET] "/assets/dom-utils/getWindow.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/_/7742d4ca.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/_/b8df2d1e.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/dom-utils/getNodeScroll.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/dom-utils/getWindowScroll.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/dom-utils/getHTMLElementScroll.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/dom-utils/getDocumentElement.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/dom-utils/getNodeName.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/dom-utils/getWindowScrollBarX.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/dom-utils/isScrollParent.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/dom-utils/getComputedStyle.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/dom-utils/getLayoutRect.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/dom-utils/listScrollParents.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/dom-utils/getParentNode.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/dom-utils/getScrollParent.js"):
+  
+Started GET "/_/084d303b.js" for 127.0.0.1 at 2026-07-25 19:49:54 -0500
+  
+ActionController::RoutingError (No route matches [GET] "/assets/dom-utils/getOffsetParent.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/dom-utils/getViewportRect.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/_/084d303b.js"):
+  
+Started GET "/_/a9ca29ce.js" for 127.0.0.1 at 2026-07-25 19:49:54 -0500
+Started GET "/_/bb24ce41.js" for 127.0.0.1 at 2026-07-25 19:49:54 -0500
+  
+ActionController::RoutingError (No route matches [GET] "/_/bb24ce41.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/_/a9ca29ce.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/dom-utils/getDocumentRect.js"):
+  
+Started GET "/_/2d19854a.js" for 127.0.0.1 at 2026-07-25 19:49:54 -0500
+Started GET "/_/c7d11060.js" for 127.0.0.1 at 2026-07-25 19:49:54 -0500
+  
+ActionController::RoutingError (No route matches [GET] "/_/2d19854a.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/_/c7d11060.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/utils/getMainAxisFromPlacement.js"):
+  
+Started GET "/_/1ba79728.js" for 127.0.0.1 at 2026-07-25 19:49:55 -0500
+Started GET "/_/6a201025.js" for 127.0.0.1 at 2026-07-25 19:49:55 -0500
+  
+ActionController::RoutingError (No route matches [GET] "/_/1ba79728.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/utils/getOppositePlacement.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/_/6a201025.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/utils/getOppositeVariationPlacement.js"):
+  
+  
+ActionController::RoutingError (No route matches [GET] "/assets/utils/computeAutoPlacement.js"):
+  
+Started GET "/" for 127.0.0.1 at 2026-07-25 19:53:01 -0500
+  [1m[36mActiveRecord::SchemaMigration Load (0.9ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.6ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.6ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 329.9ms | GC: 40.9ms)
+Completed 200 OK in 359ms (Views: 338.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 40.9ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 19:53:33 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.3ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.9ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 27.2ms | GC: 0.0ms)
+Completed 200 OK in 37ms (Views: 30.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 19:57:52 -0500
+  [1m[36mActiveRecord::SchemaMigration Load (1.0ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.6ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.6ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 358.4ms | GC: 47.3ms)
+Completed 200 OK in 388ms (Views: 366.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 47.3ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 19:57:58 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.5ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.3ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 17.4ms | GC: 0.0ms)
+Completed 200 OK in 20ms (Views: 18.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 19:59:00 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 10.4ms | GC: 0.0ms)
+Completed 200 OK in 17ms (Views: 11.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 19:59:58 -0500
+  [1m[36mActiveRecord::SchemaMigration Load (1.1ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.8ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.9ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 324.3ms | GC: 41.5ms)
+Completed 200 OK in 365ms (Views: 336.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 41.5ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 20:01:51 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 53.7ms | GC: 0.9ms)
+Completed 200 OK in 57ms (Views: 55.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.9ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 20:02:33 -0500
+  [1m[36mActiveRecord::SchemaMigration Load (1.0ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.7ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.6ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 337.5ms | GC: 42.5ms)
+Completed 200 OK in 367ms (Views: 345.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 42.5ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 20:05:07 -0500
+  [1m[36mActiveRecord::SchemaMigration Load (0.9ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.6ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.5ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 312.9ms | GC: 40.8ms)
+Completed 200 OK in 342ms (Views: 321.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 40.8ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 20:06:06 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.5ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.9ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 32.5ms | GC: 0.0ms)
+Completed 200 OK in 42ms (Views: 34.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 20:06:32 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 1.1ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 3.9ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 148.5ms | GC: 83.0ms)
+Completed 200 OK in 158ms (Views: 151.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 83.0ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 20:09:18 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 1.0ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.8ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 29.0ms | GC: 1.9ms)
+Completed 200 OK in 42ms (Views: 35.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 2.2ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 20:09:22 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 1.6ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.7ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 13.5ms | GC: 0.4ms)
+Completed 200 OK in 18ms (Views: 15.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.4ms)
+
+
+Started GET "/home/prices" for 127.0.0.1 at 2026-07-25 20:09:25 -0500
+Processing by HomeController#prices as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/prices.html.erb within layouts/application
+  Rendered home/prices.html.erb within layouts/application (Duration: 0.4ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 2.4ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 14.2ms | GC: 0.4ms)
+Completed 200 OK in 17ms (Views: 15.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.4ms)
+
+
+Started GET "/home/prices" for 127.0.0.1 at 2026-07-25 20:09:27 -0500
+Processing by HomeController#prices as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/prices.html.erb within layouts/application
+  Rendered home/prices.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 8.2ms | GC: 0.4ms)
+Completed 200 OK in 16ms (Views: 10.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.4ms)
+
+
+Started GET "/home/prices" for 127.0.0.1 at 2026-07-25 20:10:11 -0500
+Processing by HomeController#prices as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/prices.html.erb within layouts/application
+  Rendered home/prices.html.erb within layouts/application (Duration: 0.9ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 5.6ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 32.9ms | GC: 0.0ms)
+Completed 500 Internal Server Error in 38ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+ActionView::Template::Error (undefined local variable or method 'root' for an instance of #<Class:0x000079fd0a5bbe00>):
+
+Causes:
+NameError (undefined local variable or method 'root' for an instance of #<Class:0x000079fd0a5bbe00>)
+    1: <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    2:   <div class="container-fluid">
+    3:     <%= link_to "Crypto News Network", root %>
+    4:     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    5:       <span class="navbar-toggler-icon"></span>
+    6:     </button>
+  
+app/views/home/_navbar.html.erb:3
+app/views/layouts/application.html.erb:22
+Started GET "/home/prices" for 127.0.0.1 at 2026-07-25 20:10:44 -0500
+Processing by HomeController#prices as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/prices.html.erb within layouts/application
+  Rendered home/prices.html.erb within layouts/application (Duration: 0.9ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.7ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 21.4ms | GC: 0.8ms)
+Completed 200 OK in 26ms (Views: 23.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.8ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 20:10:45 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.4ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 15.8ms | GC: 0.0ms)
+Completed 200 OK in 23ms (Views: 16.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 20:38:43 -0500
+  [1m[36mActiveRecord::SchemaMigration Load (1.0ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.7ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 1.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 347.4ms | GC: 44.3ms)
+Completed 200 OK in 526ms (Views: 356.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 44.3ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 20:52:40 -0500
+  
+LoadError (cannot load such file -- rss):
+  
+app/controllers/home_controller.rb:3:in '<compiled>'
+Started GET "/" for 127.0.0.1 at 2026-07-25 20:54:31 -0500
+  [1m[36mActiveRecord::SchemaMigration Load (0.9ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+Processing by HomeController#index as HTML
+RSS Feed Error: undefined local variable or method 'feed' for an instance of HomeController
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 1.2ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 1.0ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 308.2ms | GC: 41.6ms)
+Completed 200 OK in 500ms (Views: 313.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 41.6ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 20:57:53 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.8ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.7ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 23.3ms | GC: 0.0ms)
+Completed 200 OK in 285ms (Views: 25.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/home/prices" for 127.0.0.1 at 2026-07-25 21:02:56 -0500
+  
+SyntaxError (/home/redhood/Desktop/code/rubyProj/cryptonews/app/controllers/home_controller.rb:45: syntax errors found
+  [2m43 | [m  end
+  [2m44 | [mend
+[1;31m> [m[2m45 | [m  end
+  [2m   | [m  [1;31m^~~[m unexpected 'end', ignoring it
+[1;31m> [m[2m46 | [mend
+  [2m   | [m[1;31m^~~[m unexpected 'end', ignoring it
+):
+  
+app/controllers/home_controller.rb:45: syntax errors found
+Started GET "/" for 127.0.0.1 at 2026-07-25 21:03:30 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.9ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 1.0ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 25.5ms | GC: 0.0ms)
+Completed 200 OK in 211ms (Views: 27.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.0ms)
+
+
+Started GET "/home/prices" for 127.0.0.1 at 2026-07-25 21:04:11 -0500
+Processing by HomeController#prices as HTML
+Completed 500 Internal Server Error in 2ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+NameError (undefined local variable or method 'uri' for an instance of HomeController):
+  
+app/controllers/home_controller.rb:28:in 'block in HomeController#prices'
+app/controllers/home_controller.rb:26:in 'HomeController#prices'
+Started GET "/home/prices" for 127.0.0.1 at 2026-07-25 21:05:27 -0500
+Processing by HomeController#prices as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/prices.html.erb within layouts/application
+  Rendered home/prices.html.erb within layouts/application (Duration: 10.1ms | GC: 0.1ms)
+  Rendered home/_navbar.html.erb (Duration: 1.0ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 31.9ms | GC: 0.9ms)
+Completed 200 OK in 240ms (Views: 34.9ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.9ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 21:10:57 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 1.1ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.6ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 7.9ms | GC: 0.0ms)
+Completed 200 OK in 211ms (Views: 8.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/home/prices" for 127.0.0.1 at 2026-07-25 21:54:26 -0500
+Processing by HomeController#prices as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/prices.html.erb within layouts/application
+  Rendered home/prices.html.erb within layouts/application (Duration: 4.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 5.8ms | GC: 0.0ms)
+Completed 500 Internal Server Error in 353ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.2ms)
+
+
+  
+ActionView::Template::Error (undefined method '[]' for nil):
+
+Causes:
+NoMethodError (undefined method '[]' for nil)
+    25:             <li class="list-group-item d-flex justify-content-between align-items-center py-3 border-bottom">
+    26:               <span class="fw-semibold text-secondary">US Dollar (USD)</span>
+    27:               <span class="fs-4 fw-bold text-success">
+    28:                 <%= number_to_currency(@bitcoin_prices['usd']) %>
+    29:               </span>
+    30:             </li>
+    31: 
+  
+app/views/home/prices.html.erb:28
+Started GET "/home/prices" for 127.0.0.1 at 2026-07-25 21:56:25 -0500
+Processing by HomeController#prices as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/prices.html.erb within layouts/application
+  Rendered home/prices.html.erb within layouts/application (Duration: 8.9ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.5ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 30.6ms | GC: 0.0ms)
+Completed 200 OK in 217ms (Views: 33.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 21:56:29 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.8ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.3ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 12.0ms | GC: 0.5ms)
+Completed 200 OK in 228ms (Views: 18.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 8.8ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 21:57:23 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.6ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.5ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 14.4ms | GC: 0.9ms)
+Completed 200 OK in 184ms (Views: 15.8ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 4.9ms)
+
+
+Started GET "/home/prices" for 127.0.0.1 at 2026-07-25 21:57:28 -0500
+Processing by HomeController#prices as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/prices.html.erb within layouts/application
+  Rendered home/prices.html.erb within layouts/application (Duration: 8.7ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.1ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 13.9ms | GC: 0.2ms)
+Completed 200 OK in 230ms (Views: 14.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.2ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 21:57:34 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.1ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 6.3ms | GC: 0.0ms)
+Completed 200 OK in 123ms (Views: 6.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.2ms)
+
+
+Started GET "/home/prices" for 127.0.0.1 at 2026-07-25 21:57:38 -0500
+Processing by HomeController#prices as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/prices.html.erb within layouts/application
+  Rendered home/prices.html.erb within layouts/application (Duration: 8.8ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 18.8ms | GC: 0.0ms)
+Completed 200 OK in 109ms (Views: 19.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 21:57:42 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.4ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 4.9ms | GC: 0.4ms)
+Completed 200 OK in 160ms (Views: 5.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 15.6ms)
+
+
+Started GET "/home/prices" for 127.0.0.1 at 2026-07-25 22:02:44 -0500
+  
+SyntaxError (/home/redhood/Desktop/code/rubyProj/cryptonews/config/routes.rb:4: syntax error found
+  [2m2 | [m  root "home#index"
+  [2m3 | [m  get 'home/prices'
+[1;31m> [m[2m4 | [m  get 'search', to 'home#search'
+  [2m  | [m                   [1;31m^[m unexpected string literal, expecting end-of-input
+  [2m5 | [m  # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
+  [2m6 | [m
+):
+  
+config/routes.rb:4: syntax error found
+Started GET "/" for 127.0.0.1 at 2026-07-25 22:02:48 -0500
+  
+ActionController::RoutingError (No route matches [GET] "/"):
+  
+Started GET "/" for 127.0.0.1 at 2026-07-25 22:02:48 -0500
+  
+ActionController::RoutingError (No route matches [GET] "/"):
+  
+Started GET "/" for 127.0.0.1 at 2026-07-25 22:04:38 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 4.5ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 2.0ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 39.9ms | GC: 0.4ms)
+Completed 500 Internal Server Error in 230ms (ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.9ms)
+
+
+  
+ActionView::Template::Error (undefined local variable or method 'prices_path' for an instance of #<Class:0x00007550f7742580>):
+
+Causes:
+NameError (undefined local variable or method 'prices_path' for an instance of #<Class:0x00007550f7742580>)
+    12:           <%= link_to "Home", root_path, class: "nav-link active", "aria-current": "page" %>
+    13:         </li>
+    14:         <li class="nav-item">
+    15:           <%= link_to "Live Prices", prices_path, class: "nav-link" %>
+    16:         </li>
+    17:       </ul>
+    18:       
+  
+app/views/home/_navbar.html.erb:15
+app/views/layouts/application.html.erb:22
+Started GET "/" for 127.0.0.1 at 2026-07-25 22:11:20 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.6ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 1.5ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 24.2ms | GC: 7.0ms)
+Completed 200 OK in 184ms (Views: 25.6ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 7.0ms)
+
+
+Started GET "/prices" for 127.0.0.1 at 2026-07-25 22:11:24 -0500
+Processing by HomeController#prices as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/prices.html.erb within layouts/application
+  Rendered home/prices.html.erb within layouts/application (Duration: 2.2ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.9ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 6.5ms | GC: 0.2ms)
+Completed 200 OK in 201ms (Views: 7.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.2ms)
+
+
+Started GET "/prices" for 127.0.0.1 at 2026-07-25 22:11:24 -0500
+Processing by HomeController#prices as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/prices.html.erb within layouts/application
+  Rendered home/prices.html.erb within layouts/application (Duration: 16.2ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.7ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 23.5ms | GC: 0.1ms)
+Completed 200 OK in 114ms (Views: 24.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.1ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 22:11:28 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 1.2ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 1.0ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 9.1ms | GC: 1.5ms)
+Completed 200 OK in 134ms (Views: 9.7ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 3.8ms)
+
+
+Started GET "/search?query=bitcoin&commit=Search" for 127.0.0.1 at 2026-07-25 22:11:34 -0500
+Processing by HomeController#search as HTML
+  Parameters: {"query" => "bitcoin", "commit" => "Search"}
+  Rendering layout layouts/application.html.erb
+  Rendering home/search.html.erb within layouts/application
+  Rendered home/search.html.erb within layouts/application (Duration: 5.5ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 1.2ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 16.8ms | GC: 0.0ms)
+Completed 200 OK in 168ms (Views: 17.5ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.4ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 22:19:06 -0500
+  [1m[36mActiveRecord::SchemaMigration Load (0.6ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.5ms | GC: 0.0ms)
+Started GET "/search?query=bitcoin&commit=Search" for 127.0.0.1 at 2026-07-25 22:19:07 -0500
+Processing by HomeController#search as HTML
+  Parameters: {"query" => "bitcoin", "commit" => "Search"}
+  Rendered home/_navbar.html.erb (Duration: 2.7ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 904.2ms | GC: 230.5ms)
+Completed 200 OK in 1058ms (Views: 906.4ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 230.5ms)
+
+
+  Rendering layout layouts/application.html.erb
+  Rendering home/search.html.erb within layouts/application
+  Rendered home/search.html.erb within layouts/application (Duration: 2.5ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 0.8ms | GC: 0.0ms)
+  Rendered layout layouts/application.html.erb (Duration: 8.7ms | GC: 0.0ms)
+Completed 200 OK in 165ms (Views: 9.2ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.3ms)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-25 22:19:10 -0500
+Processing by HomeController#index as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/index.html.erb within layouts/application
+  Rendered home/index.html.erb within layouts/application (Duration: 0.4ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 1.0ms | GC: 0.1ms)
+  Rendered layout layouts/application.html.erb (Duration: 6.1ms | GC: 0.1ms)
+Completed 200 OK in 173ms (Views: 7.1ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 33.1ms)
+
+
+Started GET "/prices" for 127.0.0.1 at 2026-07-25 22:19:14 -0500
+Processing by HomeController#prices as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering home/prices.html.erb within layouts/application
+  Rendered home/prices.html.erb within layouts/application (Duration: 10.0ms | GC: 0.0ms)
+  Rendered home/_navbar.html.erb (Duration: 1.6ms | GC: 0.6ms)
+  Rendered layout layouts/application.html.erb (Duration: 19.7ms | GC: 1.0ms)
+Completed 200 OK in 244ms (Views: 21.3ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 1.0ms)
+
+

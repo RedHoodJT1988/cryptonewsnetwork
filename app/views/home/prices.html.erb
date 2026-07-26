@@ -1,0 +1,72 @@
+<% 
+  # Dictionary mapping API IDs to display data
+  coin_meta = {
+    'bitcoin'  => { name: 'Bitcoin',  ticker: 'BTC', icon: '₿' },
+    'ethereum' => { name: 'Ethereum', ticker: 'ETH', icon: 'Ξ' },
+    'solana'   => { name: 'Solana',   ticker: 'SOL', icon: '◎' }
+  }
+%>
+
+<div class="container py-4">
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+      <h1 class="h2 mb-1">Live Cryptocurrency Prices</h1>
+      <p class="text-muted mb-0">Powered by CoinGecko (updated every 60 seconds)</p>
+    </div>
+    <%= link_to "← Back to News", root_path, class: "btn btn-outline-secondary" %>
+  </div>
+
+  <div class="row g-4">
+    <%# Safety check: Only try to loop if the variable exists and has data %>
+    <% if @crypto_prices.present? %>
+    
+      <% @crypto_prices.each do |coin_id, prices| %>
+        <% meta = coin_meta[coin_id] %>
+        <%# Skip if we get unexpected data that isn't in our dictionary %>
+        <% next unless meta && prices %>
+        
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card shadow-sm border-0 rounded-3 h-100">
+            <div class="card-header bg-primary text-white py-3 d-flex align-items-center justify-content-between">
+              <div class="d-flex align-items-center">
+                <span class="fs-4 fw-bold me-2"><%= meta[:icon] %></span>
+                <h5 class="card-title mb-0"><%= meta[:name] %> (<%= meta[:ticker] %>)</h5>
+              </div>
+            </div>
+
+            <div class="card-body p-4">
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item d-flex justify-content-between align-items-center py-3 border-bottom">
+                  <span class="fw-semibold text-secondary">USD</span>
+                  <span class="fs-5 fw-bold text-success">
+                    <%= number_to_currency(prices['usd']) %>
+                  </span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between align-items-center py-3 border-bottom">
+                  <span class="fw-semibold text-secondary">EUR</span>
+                  <span class="fs-5 fw-bold text-dark">
+                    <%= number_to_currency(prices['eur'], unit: '€') %>
+                  </span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between align-items-center py-3">
+                  <span class="fw-semibold text-secondary">JPY</span>
+                  <span class="fs-5 fw-bold text-dark">
+                    <%= number_to_currency(prices['jpy'], unit: '¥', precision: 0) %>
+                  </span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      <% end %>
+      
+    <% else %>
+      <%# What the user sees if the API fails entirely %>
+      <div class="col-12">
+        <div class="alert alert-warning">
+          Unable to load cryptocurrency prices at this time. Please try again later.
+        </div>
+      </div>
+    <% end %>
+  </div>
+</div>
